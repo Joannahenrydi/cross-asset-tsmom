@@ -1,0 +1,7 @@
+{
+  "status": "T1_FROZEN_PENDING_PROSPECTIVE_EVIDENCE",
+  "candidate": "T1_independent_horizons",
+  "orders_allowed": false,
+  "independent_oos_claim": false,
+  "prospective_validation_required": true
+}
