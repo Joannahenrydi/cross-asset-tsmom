@@ -4,6 +4,11 @@
 
 Defensive TSMOM v33 T1 is a frozen cross-asset trend candidate.
 
+## Key Findings
+
+- The frozen T1 candidate returned **5.31% net CAGR**, **1.076 net Sharpe** and **−7.33% maximum drawdown** on reused 2017–2020 development data.
+- Doubling modeled transaction costs reduced net Sharpe to **1.073**. Independent prospective validation is pending.
+
 ## Research Question
 
 Can independently calibrated trend horizons be combined into a cost-aware diversified portfolio?
