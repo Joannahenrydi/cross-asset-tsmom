@@ -1,0 +1,6 @@
+id,scope,role,aligned_returns,selection_use
+v33_T1,original,selected candidate,yes,archived series for inference
+v33_T2,original,class budget overlay rejected,no,unavailable
+v33_T3,original,cash and volatility overlay rejected,no,unavailable
+v33_T1_2x,stress,fixed trades with doubled costs,yes,excluded from selection
+v19,prior,control referenced in original report,separate repository,excluded from local grid

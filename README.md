@@ -10,6 +10,10 @@ On reused 2017–2020 development data, net CAGR was **5.31%** and maximum drawd
 
 ![Net equity and drawdown on reused development data](figures/research.svg)
 
+## [How robust is the 1.076 Sharpe?](reports/robustness/README.md)
+
+The 95% block bootstrap interval spans **0.062–2.240**. Seven weight mixes remained positive, but the winner ranked below the median on 36 of 70 complementary splits. The original search history is incomplete. The [replay audit](reports/robustness/README.md#4-provenance-and-reproduction) documents three freeze-hash mismatches despite close numerical agreement.
+
 ## Detailed Research Notes
 
 This repository isolates the most strongly supported candidate from the broader defensive TSMOM
