@@ -1,65 +1,14 @@
-# Defensive TSMOM v33 — Frozen T1 Candidate
+# Cross-asset trend | Three horizons after costs
 
-## Executive Summary
+**Does combining 63-, 126- and 252-session trend signals remain profitable when modeled costs double?**
 
-Defensive TSMOM v33 T1 is a frozen cross-asset trend candidate.
+On reused 2017–2020 development data, net CAGR was **5.31%** and maximum drawdown was **7.33%**. Net Sharpe moved from **1.076 to 1.073** when transaction costs doubled on identical trades.
 
-## Key Findings
+**Decision** — Keep v33 T1 frozen for independent validation. The [v19 holdout](https://github.com/Joannahenrydi/defensive-tsmom-v19-locked-test) tested a different rule.
 
-- The frozen T1 candidate returned **5.31% net CAGR**, **1.076 net Sharpe** and **−7.33% maximum drawdown** on reused 2017–2020 development data.
-- Doubling modeled transaction costs reduced net Sharpe to **1.073**. Independent prospective validation is pending.
+[Frozen protocol](docs/TSMOM_V33_T1_PROTOCOL.md) · [Reproduce the study](#reproduce) · [Research portfolio](https://github.com/Joannahenrydi)
 
-## Research Figure
-
-![Rebased net equity and drawdown over reused 2017–2020 development data, after modeled transaction and borrow costs. Independent prospective validation remains pending.](figures/research.svg)
-
-Rebased net equity and drawdown over reused 2017–2020 development data, after modeled transaction and borrow costs. Independent prospective validation remains pending.
-
-Regenerate from the repository root with `python -m pip install matplotlib==3.11.2 numpy==2.5.3` and `python plot_research.py`.
-
-## Research Question
-
-Can independently calibrated trend horizons be combined into a cost-aware diversified portfolio?
-
-## Mathematical Framework
-
-Equal-weight three horizon sleeves, each subject to portfolio and risk constraints.
-
-## Data & Assumptions
-
-Historical 2008–2016 training and reused 2017–2020 development. Net results include spread, slippage, impact and a 1% annual borrow proxy.
-
-## Model Architecture
-
-63-, 126- and 252-session sleeves use train-only calibration and cost-aware portfolio construction.
-
-## Experimental Design
-
-Compare the frozen baseline with a fixed-trade doubled transaction cost diagnostic.
-
-## Results
-
-Development net Sharpe was 1.076 at baseline and 1.073 at doubled transaction costs.
-
-## Validation
-
-Historical development and cost stress are documented in the [frozen protocol](docs/TSMOM_V33_T1_PROTOCOL.md).
-
-## Failure Analysis
-
-The research excluded rejected v33 overlays. Reused development results cannot establish independent performance.
-
-## Reproducibility
-
-See [Reproduce](#reproduce) for commands and [the freeze record](reports/T1_FREEZE.json) for settings.
-
-## Limitations
-
-Prospective evidence is pending.
-
-## Research Status
-
-**Frozen candidate.** Independent prospective validation pending.
+![Net equity and drawdown on reused development data](figures/research.svg)
 
 ## Detailed Research Notes
 
@@ -106,3 +55,7 @@ python -m scripts.evaluate_tsmom_v33_t1 --source /path/to/etf_daily.csv
 
 The source must be the frozen long-form adjusted ETF panel described by the report manifest.
 Historical backtests are research evidence, not a guarantee of future performance.
+
+### Figure generation
+
+Regenerate from the repository root with `python -m pip install matplotlib==3.11.2 numpy==2.5.3` and `python plot_research.py`.
