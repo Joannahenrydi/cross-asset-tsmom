@@ -1,5 +1,7 @@
 # Cross-asset trend | Three horizons after costs
 
+**[Validation audit · Cross-asset trend T1](validation/README.md)** — Reused validation Sharpe 1.076 (95% block interval 0.171 to 2.269). No independent OOS observation is claimed.
+
 **Does combining 63-, 126- and 252-session trend signals remain profitable when modeled costs double?**
 
 On reused 2017–2020 development data, net CAGR was **5.31%** and maximum drawdown was **7.33%**. Net Sharpe moved from **1.076 to 1.073** when transaction costs doubled on identical trades.

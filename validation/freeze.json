@@ -1,0 +1,16 @@
+{
+  "project": "cross-asset-tsmom",
+  "source": "https://github.com/Joannahenrydi/cross-asset-tsmom/tree/7edd099db0528b744f73ad8e41b02ae14246e332",
+  "ledger": "../reports/T1_independent_horizons_daily.csv",
+  "original": "reports/T1_independent_horizons_daily.csv",
+  "parent": "7edd099db0528b744f73ad8e41b02ae14246e332",
+  "benchmark": "BIL",
+  "bil_source": "c79cebcde5ab5f5a8190802d32f4b89f2a4fa7e0",
+  "start": 2008,
+  "validation": 2017,
+  "last": 2020,
+  "hashes": {
+    "../reports/T1_independent_horizons_daily.csv": "81ba64d7531661a4770c426b67e07fc4010124dced740e58f3ec5960c7e1e2ed",
+    "context.csv": "c8f3c20e56974f2fca14d4e08e0e039849ca1cd80a73fee25a2f6ec92688a9fd"
+  }
+}
